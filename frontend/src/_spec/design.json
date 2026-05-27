@@ -1,0 +1,84 @@
+{
+  "tokens": {
+    "colors": {
+      "accent": "#FDA4AF",
+      "primary": "#4F46E5",
+      "scheme": "light pastel",
+      "secondary": "#A5B4FC"
+    },
+    "typography": {
+      "fontFamily": "'Baloo 2', Arial, sans-serif",
+      "fontType": "curvy sans-serif"
+    },
+    "radii": {
+      "default": "2.5rem (pill)",
+      "full": "9999px",
+      "lg": "1rem",
+      "sm": "0.25rem"
+    },
+    "shadows": {
+      "default": "large, soft drop shadows for cards and form",
+      "lg": "0 8px 24px rgba(0,0,0,0.2)",
+      "md": "0 4px 12px rgba(0,0,0,0.15)",
+      "sm": "0 1px 3px rgba(0,0,0,0.1)"
+    },
+    "spacing": {
+      "2xl": "6rem",
+      "lg": "2rem",
+      "md": "1rem",
+      "sm": "0.5rem",
+      "xl": "4rem",
+      "xs": "0.25rem"
+    }
+  },
+  "shared_components": [
+    {
+      "name": "Header",
+      "path": "src/components/Header.jsx",
+      "purpose": "Site branding and navigation anchor at top of page.",
+      "props": []
+    },
+    {
+      "name": "HeroIntro",
+      "path": "src/components/HeroIntro.jsx",
+      "purpose": "Welcomes users, establishes fun/friendly tone.",
+      "props": []
+    },
+    {
+      "name": "AgeCalcForm",
+      "path": "src/components/AgeCalcForm.jsx",
+      "purpose": "Accepts user input and triggers age calculation.",
+      "props": []
+    },
+    {
+      "name": "ResultDisplay",
+      "path": "src/components/ResultDisplay.jsx",
+      "purpose": "Displays the calculated age and congratulatory message with animation.",
+      "props": [
+        "name",
+        "age"
+      ]
+    },
+    {
+      "name": "Footer",
+      "path": "src/components/Footer.jsx",
+      "purpose": "End-of-page branding and closure.",
+      "props": []
+    }
+  ],
+  "pages": [
+    {
+      "name": "Home",
+      "route": "/",
+      "file": "src/pages/Home.jsx",
+      "uses": [
+        "Header",
+        "HeroIntro",
+        "AgeCalcForm",
+        "ResultDisplay",
+        "Footer"
+      ]
+    }
+  ],
+  "notes": "Design DNA: Bright, rounded, playful with pastel gradients and pill-shaped elements. Prominent use of bold, curvy Google Fonts (e.g., 'Baloo 2', fallback sans-serif). Large elements, friendly icons/emojis, fun hover animations. All components keep generous white space and maximal contrast for readability. Primary/pastel palette, fun interaction cues.. Animation: Framer Motion spring animations, confetti pop-in. Interaction: button bounce, input highlight, animated result card. Color scheme: light pastel."
+}
